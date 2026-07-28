@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Manrope', Arial, sans-serif">
+  <!-- Фон: молочный -->
+  <rect width="1200" height="675" fill="#f7f3ec"/>
+  <!-- Мягкие пастельные пятна (забота, любовь к себе) -->
+  <circle cx="120" cy="120" r="220" fill="#7d9471" opacity="0.13"/>
+  <circle cx="1120" cy="600" r="230" fill="#a99a7d" opacity="0.15"/>
+  <!-- Тонкая внешняя чёрная рамка (фирменная деталь) -->
+  <rect x="40" y="40" width="1120" height="595" fill="none" stroke="#1d1b17" stroke-width="3"/>
+
+  <!-- Левая часть: заголовок + направления -->
+  <text x="92" y="250" font-size="62" font-weight="800" fill="#1d1b17">Забота о теле,</text>
+  <text x="92" y="322" font-size="62" font-weight="800" fill="#1d1b17">которая начинается</text>
+  <text x="92" y="394" font-size="62" font-weight="700" font-style="italic" fill="#7d9471" font-family="Georgia, 'Playfair Display', serif">с любви к себе</text>
+  <text x="94" y="470" font-size="25" letter-spacing="1.5" fill="#4a443c">Реформеры · Аэройога · Йога · TRX · Растяжка</text>
+  <text x="94" y="512" font-size="22" fill="#6f695c">Пилатес и умный фитнес · Магнитогорск</text>
+
+  <!-- Правый верх: фирменный логотип-бокс «№1 СТУДИЯ» -->
+  <g transform="translate(838, 96)">
+    <rect x="0" y="0" width="256" height="256" fill="#fffdf8" stroke="#1d1b17" stroke-width="5"/>
+    <text x="128" y="118" font-size="86" font-weight="800" fill="#1d1b17" text-anchor="middle" font-family="Arial, sans-serif">№1</text>
+    <text x="128" y="170" font-size="34" font-weight="600" letter-spacing="9" fill="#1d1b17" text-anchor="middle">СТУДИЯ</text>
+    <text x="128" y="200" font-size="15" letter-spacing="3" fill="#6f695c" text-anchor="middle">УМНОГО ФИТНЕСА</text>
+    <text x="128" y="226" font-size="16" font-weight="700" letter-spacing="1" fill="#1d1b17" text-anchor="middle">+7 (922) 695-01-11</text>
+  </g>
+  <!-- Адрес под логотипом -->
+  <text x="966" y="400" font-size="22" font-weight="700" fill="#1d1b17" text-anchor="middle">г. Магнитогорск</text>
+  <text x="966" y="430" font-size="20" fill="#4a443c" text-anchor="middle">пр. Ленина, 71а, 2 этаж</text>
+
+  <!-- Нижняя плашка-оффер -->
+  <rect x="838" y="500" width="256" height="70" rx="12" fill="#7d9471"/>
+  <text x="966" y="536" font-size="18" fill="#fffdf8" text-anchor="middle" opacity="0.9">Первое пробное</text>
+  <text x="966" y="560" font-size="24" font-weight="800" fill="#fffdf8" text-anchor="middle">от 350 ₽</text>
+</svg>

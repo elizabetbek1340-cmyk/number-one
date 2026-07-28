@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" font-family="Georgia, 'Playfair Display', serif">
+  <rect width="500" height="500" fill="#f7f3ec"/>
+  <circle cx="250" cy="250" r="250" fill="#7d9471" opacity="0.10"/>
+  <!-- Фирменная чёрная рамка -->
+  <rect x="26" y="26" width="448" height="448" rx="20" fill="none" stroke="#1d1b17" stroke-width="5"/>
+  <!-- Монограмма -->
+  <text x="250" y="250" font-size="180" font-weight="700" fill="#1d1b17" text-anchor="middle">№1</text>
+  <text x="250" y="322" font-size="44" font-weight="700" letter-spacing="14" fill="#1d1b17" text-anchor="middle">СТУДИЯ</text>
+  <text x="250" y="356" font-size="18" letter-spacing="6" fill="#6f695c" text-anchor="middle" font-family="Arial, sans-serif">УМНОГО ФИТНЕСА</text>
+  <text x="250" y="390" font-size="19" font-weight="700" fill="#1d1b17" text-anchor="middle" font-family="Arial, sans-serif">+7 (922) 695-01-11</text>
+</svg>
