@@ -335,3 +335,47 @@ body { font-family: var(--font); color: var(--text); line-height: 1.65; backgrou
   .hero-enter { animation: none; }
   .reveal { opacity: 1 !important; transform: none !important; transition: none; }
 }
+
+/* ============================================================================
+   МОБИЛЬНЫЙ ГЕРОЙ: фото реформеров на фоне + тёмный скрим + светлый текст.
+   Только для телефонов (≤720px). Десктоп/планшет не затрагивается.
+   ========================================================================== */
+@media (max-width: 720px) {
+  .hero {
+    position: relative;
+    padding: 46px 0 54px;
+    background-color: var(--dark);
+    /* градиент-скрим (темнее сверху и снизу, светлее в центре — там видно реформеры)
+       + само фото. Файл фиксированный; при смене hero.image поменять и здесь. */
+    background-image:
+      linear-gradient(180deg, rgba(18,20,16,0.82) 0%, rgba(18,20,16,0.56) 40%, rgba(18,20,16,0.60) 72%, rgba(18,20,16,0.78) 100%),
+      url("../assets/image-1785266185177.webp");
+    background-size: cover;
+    background-position: center 30%;
+  }
+  /* арочное фото убираем — оно теперь фон */
+  .hero-right { display: none; }
+  .hero-inner { gap: 0; }
+  .hero-left { position: relative; z-index: 1; }
+
+  /* Текст — светлый и читабельный поверх фото */
+  .hero-left h1 { color: #fffdf8; text-shadow: 0 1px 3px rgba(0,0,0,0.6), 0 2px 22px rgba(0,0,0,0.6); }
+  .hero-left h1 .accent-italic { color: #cfdcbf; }
+  .hero-subtitle { color: #f2efe8; text-shadow: 0 1px 3px rgba(0,0,0,0.55), 0 1px 14px rgba(0,0,0,0.5); }
+  .hero-subtitle .accent-italic { color: #cfdcbf; }
+
+  /* Оффер-плашка и инфо-пилюли — «стекло» со светлым текстом */
+  .hero-offer {
+    background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.55);
+    color: #fffdf8; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  }
+  .hero-info span {
+    background: rgba(255,255,255,0.13); border-color: rgba(255,255,255,0.5);
+    color: #fffdf8; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  }
+  /* Вторичная ссылка «Смотреть расписание» — светлая */
+  #hero-secondary { color: #fffdf8; border-bottom-color: rgba(255,255,255,0.55); }
+
+  /* Плавный переход к следующей секции */
+  .ticker { border-top: none; }
+}
